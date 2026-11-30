@@ -5613,12 +5613,12 @@
     "active_min": 0
   },
   "2026-11-29": {
-    "hr_avg": 59.0,
+    "hr_avg": 74.3,
     "hr_min": 55,
-    "hr_max": 76,
-    "hr_readings": 47,
-    "hrv": 28,
-    "steps": 24,
+    "hr_max": 116,
+    "hr_readings": 88,
+    "hrv": 37,
+    "steps": 7982,
     "vo2_max": 31
   }
 }
