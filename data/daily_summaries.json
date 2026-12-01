@@ -5636,12 +5636,12 @@
     "active_min": 10
   },
   "2026-11-30": {
-    "hr_avg": 70.3,
+    "hr_avg": 75.0,
     "hr_min": 57,
-    "hr_max": 91,
-    "hr_readings": 69,
+    "hr_max": 116,
+    "hr_readings": 82,
     "sleep_rhr": 58,
-    "hrv": 36,
+    "hrv": 37,
     "sleep_hrv": 35,
     "sleep_score": 66,
     "sleep_hrs": 5.38,
@@ -5649,13 +5649,13 @@
     "rem_sleep_min": 48,
     "light_sleep_min": 214,
     "sleep_efficiency": 66,
-    "time_in_bed_min": 489,
+    "time_in_bed_min": 494,
     "bedtime_start": 1796020620,
-    "bedtime_end": 1796049960,
-    "recovery": 61,
-    "steps": 305,
-    "movement": 68,
+    "bedtime_end": 1796050260,
+    "recovery": 66,
+    "steps": 4307,
+    "movement": 76,
     "vo2_max": 31,
-    "active_min": 0
+    "active_min": 5
   }
 }
