@@ -5705,5 +5705,9 @@
     "movement": 62,
     "vo2_max": 31,
     "active_min": 0
+  },
+  "2026-12-04": {
+    "sleep_rhr": 52,
+    "vo2_max": 31
   }
 }
