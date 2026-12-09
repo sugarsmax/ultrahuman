@@ -5279,6 +5279,10 @@
     "vo2_max": 31
   },
   "2026-11-11": {
+    "hr_avg": 70.5,
+    "hr_min": 54,
+    "hr_max": 105,
+    "hr_readings": 136,
     "hrv": 61,
     "steps": 1536,
     "movement": 39,
