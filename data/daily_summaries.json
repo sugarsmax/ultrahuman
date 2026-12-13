@@ -5459,12 +5459,6 @@
     "active_min": 0
   },
   "2026-11-22": {
-    "hr_avg": 63.6,
-    "hr_min": 58,
-    "hr_max": 83,
-    "hr_readings": 48,
-    "hrv": 29,
-    "steps": 22,
     "movement": 59,
     "vo2_max": 31,
     "active_min": 9
@@ -5729,6 +5723,9 @@
     "vo2_max": 31
   },
   "2026-12-12": {
+    "vo2_max": 31
+  },
+  "2026-12-13": {
     "vo2_max": 31
   }
 }
