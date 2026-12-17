@@ -5442,6 +5442,7 @@
   },
   "2026-11-20": {
     "sleep_rhr": 54,
+    "steps": 809,
     "movement": 58,
     "vo2_max": 31,
     "active_min": 0
