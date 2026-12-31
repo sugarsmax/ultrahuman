@@ -1,0 +1,2 @@
+# One fingerprint per line — confirmed false positives only.
+# gitleaks detect --verbose prints Fingerprint for each finding.

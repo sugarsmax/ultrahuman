@@ -1,0 +1,25 @@
+# ultrahuman — secret scanning.
+# API tokens belong in GitHub Actions secrets or local .env (gitignored).
+# Run: gitleaks detect --source . --config .gitleaks.toml --verbose
+
+title = "ultrahuman gitleaks"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Placeholders and fixtures (add only after redacting real values)"
+regexes = [
+  '''(?i)YOUR_API_KEY_HERE''',
+  '''(?i)your[-_]?api[-_]?key''',
+  '''(?i)REPLACE_ME''',
+  '''(?i)<[A-Z][A-Z0-9_]*>''',
+  '''\$\{[A-Za-z0-9_]+\}''',
+  '''\$\{env:[A-Za-z0-9_]+\}''',
+  '''ghp_xxx''',
+]
+paths = [
+  '''(?i)\.gitleaks\.toml$''',
+  '''(?i)\.gitleaksignore$''',
+  '''(?i)^\.env$''',
+]
