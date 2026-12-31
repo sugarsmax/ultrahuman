@@ -48,6 +48,9 @@ jobs:
       - name: Generate charts
         run: |
           mkdir -p output
+          # Clear committed/stale charts so the dashboard never shows old images
+          # as current when this run generates none (e.g. no ring data).
+          rm -f output/hr_dense_*.png output/hr_weekly_*.png
           python scripts/hr_charts_20251209.py --input data/last_7_days.json --week-offset 0
           python scripts/hr_charts_20251209.py --input data/last_7_days.json --week-offset 1
           python scripts/hr_charts_20251209.py --input data/last_7_days.json --week-offset 2

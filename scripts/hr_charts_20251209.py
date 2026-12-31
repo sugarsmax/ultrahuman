@@ -414,8 +414,10 @@ def main():
     print(f"Loaded {len(hr_df)} HR readings, {len(sleep_df)} days of sleep data")
     
     if hr_df.empty:
-        print("No heart rate data found in the file.")
-        sys.exit(1)
+        # No ring data in the window (e.g. ring not worn). This is expected,
+        # not a failure: skip chart generation and let the run finish.
+        print("No heart rate data in the input file; skipping chart generation.")
+        return 0
     
     # Generate charts
     print("\nGenerating charts...")
